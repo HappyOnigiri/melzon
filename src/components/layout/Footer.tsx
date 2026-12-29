@@ -27,7 +27,7 @@ export function Footer() {
             </svg>
           </a>
           <a
-            href="https://github.com/melchamoon/melzon"
+            href="https://github.com/HappyOnigiri/melzon"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-white/100 transition-colors"
